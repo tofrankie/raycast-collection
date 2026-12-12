@@ -36,7 +36,7 @@
   },
   "dependencies": {
     "@octokit/core": "^7.0.8",
-    "@raycast/api": "^2.6.3",
+    "@raycast/api": "^1.104.25",
     "@raycast/utils": "^2.3.2",
     "browser-tab-bridge": "^0.1.1"
   },

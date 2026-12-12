@@ -44,7 +44,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@raycast/api": "^2.6.2",
+    "@raycast/api": "^1.104.25",
     "@raycast/utils": "^2.3.2",
     "@tanstack/react-query": "^5.104.1",
     "dayjs": "^1.11.23",
