@@ -3,7 +3,7 @@
   "name": "atlassian-data-center",
   "title": "Atlassian (Self-Hosted)",
   "type": "module",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Search Confluence pages and Jira issues on self-hosted Atlassian Data Center with CQL and JQL, view Jira boards, worklogs and notifications.",
   "icon": "logo-atlassian.png",
   "author": "tofrankie",
